@@ -1309,3 +1309,8 @@ footer.footer,
 .vl-photo-links a{ color: var(--vl-blue) !important; padding: .32rem 0; border-bottom: 1px solid #dbe4ec; font-size: .95rem; font-weight: 600; text-decoration: none; }
 .vl-photo-links a:hover, .vl-photo-links a:focus-visible{ text-decoration: underline; }
 @media (max-width:1000px){ .vl-photo-wrap{ align-items: flex-start; } }
+/* Left menu: larger, bolder page names (17px is the largest size at which
+   "Funded Research – Grants" still fits on one line inside the margin) */
+#quarto-sidebar .sidebar-item .menu-text{ font-size: 17px; font-weight: 600; color: #fff; }
+#quarto-sidebar .sidebar-item .sidebar-link.active .menu-text{ font-weight: 800; }
+#quarto-sidebar .sidebar-item{ margin-bottom: .55rem; }
