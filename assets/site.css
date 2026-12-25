@@ -1301,3 +1301,5 @@ footer.footer,
 .vl-figure-feature{ margin-left: 0; margin-right: 0; padding-left: .75rem; padding-right: .75rem; }
 /* Research: second paper under the same theme */
 .contribution-timeline h3.contribution-second{ margin-top: .7rem; }
+/* Left menu: keep each page name on one line */
+#quarto-sidebar .menu-text{ white-space: nowrap; }
