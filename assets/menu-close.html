@@ -1,0 +1,9 @@
+<script>
+// Phone menu: close it after a submenu item on the same page is tapped.
+document.addEventListener("click", function (e) {
+  var link = e.target.closest && e.target.closest("#quarto-sidebar a.sidebar-link[href*='#']");
+  if (!link || window.innerWidth >= 992 || link.pathname !== location.pathname) return;
+  var button = document.querySelector(".quarto-btn-toggle");
+  if (button && document.querySelector("#quarto-sidebar.show")) button.click();
+});
+</script>

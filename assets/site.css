@@ -1357,3 +1357,24 @@ footer.footer,
 /* Wide monitors: the page is centered at 1560px, so the blue margin must move with it.
    This keeps it 252px wide at every size, enough for the longest menu name. */
 @media (min-width: 992px){ body::before{ width: calc(max(0px, (100% - 1560px) / 2) + 252px) !important; } }
+/* Left menu: folding submenus */
+#quarto-sidebar{ padding-left: 14px !important; }
+#quarto-sidebar .sidebar-item .menu-text{ font-size: 16.5px; }
+#quarto-sidebar .sidebar-item-section > .sidebar-item-container{ position: relative; }
+#quarto-sidebar .sidebar-item-section > .sidebar-item-container > .sidebar-link{ flex: none; }
+#quarto-sidebar .sidebar-item-toggle{ position: absolute; left: 212px; top: 50%; width: 26px; height: 30px; margin: -15px 0 0; padding: 0 !important; display: flex; align-items: center; justify-content: center; color: #fff !important; cursor: pointer; }
+#quarto-sidebar .sidebar-item-toggle .bi{ margin: 0 !important; font-size: 12px; }
+#quarto-sidebar .sidebar-item-toggle:focus-visible{ outline: 2px solid #fff; border-radius: 3px; }
+#quarto-sidebar ul.sidebar-section.depth1{ margin: .1rem 0 .5rem 2px !important; padding: 0 0 0 12px !important; border-left: 1px solid rgba(255,255,255,.35); }
+#quarto-sidebar ul.sidebar-section.depth1 .sidebar-item{ margin: 0 0 .1rem !important; }
+#quarto-sidebar ul.sidebar-section.depth1 .menu-text{ font-size: 14.5px; font-weight: 500; color: #dfe9f3; }
+#quarto-sidebar ul.sidebar-section.depth1 .sidebar-link:hover .menu-text{ color: #fff; text-decoration: underline; }
+h2[id], section[id]{ scroll-margin-top: 1.5rem; }
+/* Phone menu: room for the arrows, larger tap targets, titles clear of the top bar */
+@media (max-width: 991.98px){
+  #quarto-sidebar.sidebar{ width: 272px !important; max-width: 90vw; }
+  #quarto-sidebar .sidebar-item{ margin-bottom: .5rem; }
+  #quarto-sidebar .sidebar-item-container > .sidebar-link{ padding-top: .3rem; padding-bottom: .3rem; }
+  #quarto-sidebar .sidebar-item-toggle{ width: 36px; height: 38px; margin-top: -19px; }
+  h2[id], section[id]{ scroll-margin-top: 4rem; }
+}
