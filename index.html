@@ -77,7 +77,7 @@ ul.task-list li input[type="checkbox"] {
 <meta name="robots" content="noindex, nofollow">
 
 
-<link rel="stylesheet" href="assets/site.css?v=362fe58a">
+<link rel="stylesheet" href="assets/site.css?v=467eebec">
 </head>
 
 <body class="nav-sidebar docked quarto-light">
@@ -176,7 +176,11 @@ ul.task-list li input[type="checkbox"] {
     <p class="vl-affiliation"><strong>Professor of Decision Sciences</strong><br>
     <strong>George Washington University</strong><br>
     Joint appointments in Electrical &amp; Computer Engineering and Engineering Management &amp; Systems Engineering</p>
-    <p class="vl-lead">My research focuses on the development of theoretically rigorous and computationally efficient models for complex operational systems, with applications in healthcare, infrastructure, energy, transportation, logistics, disaster response, security, finance, and supply chains.</p>
+    <div class="vl-bio">
+      <p>I joined the George Washington University in 2008, after a two-year visiting assistant professor position at Carnegie Mellon University. I received my Ph.D. in Management Science/Operations Research from Rutgers University.</p>
+      <p>My research focuses on the development of theoretically rigorous and computationally efficient models for decision-making under uncertainty, with applications in healthcare, energy and infrastructure, transportation and logistics, disaster response, security, finance, and supply chains.</p>
+      <p>My work has been supported by <a href="#grants">20 research grants</a> totaling approximately $5.5 million, including sustained federal funding from NSF, ONR, and ARO. It has been recognized with <a href="#awards">the Koopman Award, three best-paper awards, and the Excellence Research Award in Applied Mathematics</a>. I hold <a href="#editorial">seven editorial board positions</a>, including Associate Editor for <em>Operations Research</em>, <em>Mathematical Programming</em>, and <em>INFORMS Journal on Computing</em>.</p>
+    </div>
   </div>
   <div class="vl-photo-wrap">
     <img class="vl-photo" src="assets/images/miguel-lejeune.jpg?v=afe6d6b6" width="220" height="250" alt="Portrait of Miguel A. Lejeune">
@@ -214,13 +218,13 @@ ul.task-list li input[type="checkbox"] {
       <div class="vl-impact-number">Top Journals</div>
       <p><em>Operations Research</em>, <em>Management Science</em>, <em>Mathematical Programming</em>, <em>INFORMS Journal on Computing</em>, <em>Manufacturing &amp; Service Operations Management</em>, and others.</p>
     </div>
-    <div class="vl-credibility-block">
+    <div class="vl-credibility-block vl-jump" id="grants">
       <div class="vl-impact-number">20 Research Grants</div>
-      <p>Approximately <strong>$5.5 million</strong> in research funding, including sustained federal support from <strong>NSF, ONR, and ARO</strong>.</p>
+      <p>Approximately <strong>$5.5 million</strong> in research funding, including sustained federal support from <strong>NSF, ONR, and ARO</strong>. <a class="vl-more" href="projects.html">View the grants →</a></p>
     </div>
   </div>
 
-  <div class="vl-recognition-intro">
+  <div class="vl-recognition-intro vl-jump" id="awards">
     <div class="vl-impact-number">Research Recognition</div>
     <p>My work has received the <strong>Koopman Award</strong>, three <strong>best-paper awards</strong>, the <strong>Excellence Research Award in Applied Mathematics</strong>, and other research and professional distinctions.</p>
   </div>
@@ -234,12 +238,11 @@ ul.task-list li input[type="checkbox"] {
   </div>
 </section>
 
-<p class="vl-editorial-note"><strong>Editorial Service.</strong>
-Associate Editor for <em>Operations Research</em>, <em>INFORMS Journal on Computing</em>,
-<em>Mathematical Programming</em>, <em>Computational Optimization and Applications</em>,
-<em>Open Journal on Mathematical Optimization</em>, and <em>Journal of Global Optimization</em>.<br>
-<strong>Advisory Board.</strong> <em>OMEGA</em>.
-</p>
+<section class="vl-editorial vl-jump" id="editorial">
+  <div class="vl-impact-number">Seven Editorial Board Positions</div>
+  <p><strong>Associate Editor:</strong> <em>Operations Research</em>, <em>INFORMS Journal on Computing</em>, <em>Mathematical Programming</em>, <em>Computational Optimization and Applications</em>, <em>Open Journal on Mathematical Optimization</em>, and <em>Journal of Global Optimization</em>.</p>
+  <p><strong>Advisory Board:</strong> <em>OMEGA</em>.</p>
+</section>
 
 
 <section class="vl-publications-full">
@@ -274,6 +277,21 @@ Associate Editor for <em>Operations Research</em>, <em>INFORMS Journal on Comput
   </article>
 </section>
 
+<script>
+/* Bio links: scroll to the matching section and briefly highlight its heading. Without JavaScript they are ordinary links. */
+document.querySelectorAll('.vl-bio a[href*="#"]').forEach(function (a) {
+  var id = a.getAttribute('href').split('#')[1], target = document.getElementById(id);
+  if (!target) return;
+  a.addEventListener('click', function (e) {
+    e.preventDefault(); e.stopImmediatePropagation();
+    var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    history.pushState(null, '', '#' + id);
+    target.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+    target.classList.add('vl-hit');
+    setTimeout(function () { target.classList.remove('vl-hit'); }, 4000);
+  }, true);
+});
+</script>
 
 
 

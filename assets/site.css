@@ -1314,3 +1314,14 @@ footer.footer,
 #quarto-sidebar .sidebar-item .menu-text{ font-size: 17px; font-weight: 600; color: #fff; }
 #quarto-sidebar .sidebar-item .sidebar-link.active .menu-text{ font-weight: 800; }
 #quarto-sidebar .sidebar-item{ margin-bottom: .55rem; }
+/* Home: short bio, with links to the matching sections lower on the page */
+.vl-bio{ max-width: 820px; margin-top: 1.3rem; }
+.vl-bio p{ margin: 0 0 .85rem; color: #405a72; font-size: 1.02rem; }
+.vl-bio a{ color: var(--vl-blue); font-weight: 600; text-decoration: underline; text-underline-offset: .18em; }
+@media (min-width: 1001px){ .vl-home-hero{ align-items: start; } .vl-photo-wrap{ margin-top: .55rem; } }
+.vl-editorial{ margin: 0 0 1.6rem; padding-top: 1.25rem; }
+.vl-editorial p{ margin: .55rem 0 0; color: #53697f; }
+.vl-more{ color: var(--vl-blue) !important; white-space: nowrap; }
+.vl-jump{ scroll-margin-top: 3rem; }
+.vl-jump .vl-impact-number{ transition: background-color .6s, box-shadow .6s; }
+.vl-hit .vl-impact-number{ background-color: #fff1c2; box-shadow: 0 0 0 .35rem #fff1c2; width: fit-content; }
