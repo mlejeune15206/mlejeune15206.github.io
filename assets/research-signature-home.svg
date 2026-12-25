@@ -19,7 +19,7 @@
 
 <rect width="2100" height="650" rx="18" fill="#edf4fa"/>
 <text x="58" y="58" class="sans kicker">RESEARCH AT A GLANCE</text>
-<text x="58" y="105" class="serif" font-size="38" font-weight="700">From Models to Real-World Impact</text>
+<text x="58" y="105" class="serif" font-size="38" font-weight="700">From Modeling to Real-World Impact</text>
 
 <!-- Methodology labels -->
 <g class="sans side">
