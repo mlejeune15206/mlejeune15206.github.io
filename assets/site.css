@@ -1325,3 +1325,23 @@ footer.footer,
 .vl-jump{ scroll-margin-top: 3rem; }
 .vl-jump .vl-impact-number{ transition: background-color .6s, box-shadow .6s; }
 .vl-hit .vl-impact-number{ background-color: #fff1c2; box-shadow: 0 0 0 .35rem #fff1c2; width: fit-content; }
+/* Home figure: wide version, and a stacked version for narrow screens */
+.vl-figure-feature{ container-type: inline-size; padding: 0; }
+.rg-wide{ display: block; width: 100%; height: auto; }
+.rg-wide text{ font-family: Inter, "Segoe UI", Arial, sans-serif; font-size: 15.5px; fill: #334d67; }
+.rg-wide .rg-k{ font-size: 13px; font-weight: 700; letter-spacing: 1.6px; fill: #315f8a; }
+.rg-wide .rg-t{ font-family: Georgia, "Times New Roman", serif; font-size: 25px; font-weight: 700; fill: #17395e; }
+.rg-wide .rg-n{ font-family: Georgia, "Times New Roman", serif; font-size: 19.5px; font-weight: 700; fill: #17395e; }
+.rg-wide .rg-i{ font-style: italic; fill: #40658a; }
+.rg-stack{ display: none; padding: 24px 22px; background: #edf4fa; border-radius: 10px; color: #334d67; font-size: 16px; line-height: 1.35; text-align: center; }
+.rg-stack .rg-k{ font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #315f8a; }
+.rg-stack .rg-t{ margin: 2px 0 20px; font-family: Georgia, "Times New Roman", serif; font-size: 23px; font-weight: 700; line-height: 1.25; color: #17395e; }
+.rg-stack .rg-c{ width: 168px; height: 168px; margin: 0 auto; display: grid; place-items: center; border: 2px solid; border-radius: 50%; font-family: Georgia, "Times New Roman", serif; font-size: 21px; font-weight: 700; line-height: 1.2; color: #17395e; }
+.rg-stack .rg-sub, .rg-stack .rg-a{ font-style: italic; color: #40658a; }
+.rg-stack .rg-sub{ margin: 10px 0 12px; }
+.rg-stack .rg-a{ padding: 12px 0 16px; }
+.rg-stack .rg-a svg{ display: block; width: 18px; height: 50px; margin: 0 auto 6px; }
+.rg-stack ul{ list-style: none; max-width: 420px; margin: 0 auto; padding: 0; }
+.rg-stack li{ margin: 0; padding: 7px 4px; border-top: 1px solid #cddbe8; }
+.rg-stack .rg-f{ margin: 20px 0 0; padding: 12px 14px; background: #dfeaf4; border-radius: 8px; color: #315f8a; }
+@container (max-width: 699px){ .rg-wide{ display: none; } .rg-stack{ display: block; } }
