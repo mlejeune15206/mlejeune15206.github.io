@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 0 2050 650" role="img" aria-labelledby="title desc">
+<title id="title">Research at a glance</title>
+<desc id="desc">Modeling and methodology, reformulations and algorithms, and high-impact applications are linked bidirectionally. Real-world applications and data generate new modeling and computational questions.</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#315f8a"/>
+  </marker>
+  <style>
+    .serif{font-family:Georgia,'Times New Roman',serif;fill:#17395e}
+    .sans{font-family:Inter,'Segoe UI',Arial,sans-serif;fill:#334d67}
+    .kicker{font-size:18px;font-weight:700;letter-spacing:2.4px;fill:#315f8a}
+    .nodeTitle{font-size:30px;font-weight:700}
+    .nodeSub{font-size:20px;font-style:italic;fill:#4f7295}
+    .side{font-size:18px}
+    .connector{font-size:20px;font-style:italic;fill:#4f7295}
+    .feedback{font-size:19px;font-style:italic;fill:#4f7295}
+  </style>
+</defs>
+
+<rect width="2100" height="650" rx="18" fill="#edf4fa"/>
+<text x="58" y="58" class="sans kicker">RESEARCH AT A GLANCE</text>
+<text x="58" y="105" class="serif" font-size="38" font-weight="700">From Models to Real-World Impact</text>
+
+<!-- Methodology labels -->
+<g class="sans side">
+  <text x="360" y="200" text-anchor="end"><tspan x="360">Stochastic &amp; Chance-Constrained</tspan><tspan x="360" dy="23">Programming</tspan></text>
+  <text x="360" y="270" text-anchor="end"><tspan x="360">Distributionally Robust</tspan><tspan x="360" dy="23">Optimization</tspan></text>
+  <text x="360" y="340" text-anchor="end"><tspan x="360">Decision-Dependent</tspan><tspan x="360" dy="23">Uncertainty</tspan></text>
+  <text x="360" y="420" text-anchor="end">Queueing Optimization</text>
+</g>
+<g stroke="#9bb6cf" stroke-width="2" fill="none">
+  <path d="M377 210 L420 240"/><path d="M377 280 L415 285"/>
+  <path d="M377 350 L415 330"/><path d="M377 420 L426 370"/>
+</g>
+<g fill="#315f8a">
+  <circle cx="377" cy="210" r="5"/><circle cx="377" cy="280" r="5"/>
+  <circle cx="377" cy="350" r="5"/><circle cx="377" cy="420" r="5"/>
+</g>
+
+<!-- Three research nodes: deliberately separated by wide clear gaps -->
+<circle cx="550" cy="315" r="125" fill="#dce9f6" stroke="#8fb1d1" stroke-width="2.5"/>
+<circle cx="1050" cy="315" r="125" fill="#e3e8f7" stroke="#99abd6" stroke-width="2.5"/>
+<circle cx="1550" cy="315" r="125" fill="#dceceb" stroke="#8db7b3" stroke-width="2.5"/>
+
+<text x="550" y="302" text-anchor="middle" class="serif nodeTitle">Modeling &amp;</text>
+<text x="550" y="338" text-anchor="middle" class="serif nodeTitle">Methodology</text>
+
+<text x="1050" y="297" text-anchor="middle" class="serif nodeTitle">Reformulations</text>
+<text x="1050" y="333" text-anchor="middle" class="serif nodeTitle">&amp; Algorithms</text>
+
+<text x="1550" y="302" text-anchor="middle" class="serif nodeTitle">High-Impact</text>
+<text x="1550" y="338" text-anchor="middle" class="serif nodeTitle">Applications</text>
+
+<!-- Connector 1: caption fully inside the open gap, above arrow -->
+<text x="800" y="238" text-anchor="middle" class="sans connector">
+  <tspan x="800">models create</tspan>
+  <tspan x="800" dy="21">computational challenges</tspan>
+</text>
+<path d="M695 330 H905" stroke="#315f8a" stroke-width="4" fill="none"
+      marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+
+<!-- Connector 2: caption fully inside the open gap, above arrow -->
+<text x="1300" y="238" text-anchor="middle" class="sans connector">
+  <tspan x="1300">algorithms enable</tspan>
+  <tspan x="1300" dy="21">real-world solutions</tspan>
+</text>
+<path d="M1195 330 H1405" stroke="#315f8a" stroke-width="4" fill="none"
+      marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+
+<!-- Node descriptors below circles -->
+<text x="550" y="470" text-anchor="middle" class="sans nodeSub">Uncertainty · Risk</text>
+<text x="1050" y="470" text-anchor="middle" class="sans nodeSub">Properties · Tractability</text>
+<text x="1526" y="470" text-anchor="middle" class="sans nodeSub">Reliability · Resilience · Service</text>
+
+<!-- Application labels -->
+<g class="sans side">
+  <text x="1735" y="192"><tspan x="1735">Healthcare &amp; Medical</tspan><tspan x="1735" dy="23">Operations</tspan></text>
+  <text x="1735" y="260"><tspan x="1735">Energy, Infrastructure</tspan><tspan x="1735" dy="23">&amp; Resilience</tspan></text>
+  <text x="1735" y="328">Transportation &amp; Logistics</text>
+  <text x="1735" y="375"><tspan x="1735">Disaster &amp; Humanitarian</tspan><tspan x="1735" dy="23">Response</tspan></text>
+  <text x="1735" y="443">Military &amp; Security Operations</text>
+  <text x="1735" y="490"><tspan x="1735">Finance &amp; Risk</tspan><tspan x="1735" dy="23">Supply Chain &amp; Operations</tspan></text>
+</g>
+<g stroke="#94b8b5" stroke-width="2" fill="none">
+  <path d="M1672 248 L1715 203"/><path d="M1678 278 L1715 270"/>
+  <path d="M1680 315 L1715 328"/><path d="M1676 352 L1715 386"/>
+  <path d="M1668 380 L1715 443"/><path d="M1658 395 L1715 490"/>
+</g>
+<g fill="#397e79">
+  <circle cx="1715" cy="203" r="5"/><circle cx="1715" cy="270" r="5"/>
+  <circle cx="1715" cy="328" r="5"/><circle cx="1715" cy="386" r="5"/>
+  <circle cx="1715" cy="443" r="5"/><circle cx="1715" cy="490" r="5"/>
+</g>
+
+<!-- Feedback loop -->
+<path d="M1550 505 C1400 565, 760 565, 550 505"
+      stroke="#315f8a" stroke-width="2.8" fill="none" marker-end="url(#arrow)"/>
+<text x="1050" y="594" text-anchor="middle" class="sans feedback">
+  <tspan x="1050">Real-world applications and data generate new modeling, methodological,</tspan>
+  <tspan x="1050" dy="22">and computational questions</tspan>
+</text>
+</svg>
