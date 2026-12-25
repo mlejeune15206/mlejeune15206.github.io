@@ -1351,3 +1351,9 @@ footer.footer,
 .vl-photo-wrap{ margin-top: 0; }
 @media (min-width: 992px){ .vl-home-hero{ padding-top: 1rem; } }
 @media (min-width: 1001px){ .vl-photo-wrap{ margin-top: .5rem; } }
+/* Home: let the introduction run closer to the portrait */
+@media (min-width: 1001px){ .vl-home-hero{ grid-template-columns: minmax(0,1fr) 220px; gap: 2.5rem; } }
+.vl-home-copy, .vl-home-copy .vl-subtitle, .vl-home-copy .vl-bio{ max-width: none; }
+/* Wide monitors: the page is centered at 1560px, so the blue margin must move with it.
+   This keeps it 252px wide at every size, enough for the longest menu name. */
+@media (min-width: 992px){ body::before{ width: calc(max(0px, (100% - 1560px) / 2) + 252px) !important; } }
