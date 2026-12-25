@@ -1303,3 +1303,9 @@ footer.footer,
 .contribution-timeline h3.contribution-second{ margin-top: .7rem; }
 /* Left menu: keep each page name on one line */
 #quarto-sidebar .menu-text{ white-space: nowrap; }
+/* Home: CV, contact and profile links under the portrait */
+.vl-photo-wrap{ flex-direction: column; align-items: flex-end; }
+.vl-photo-links{ width: 220px; max-width: 100%; margin-top: .85rem; display: flex; flex-direction: column; }
+.vl-photo-links a{ color: var(--vl-blue) !important; padding: .32rem 0; border-bottom: 1px solid #dbe4ec; font-size: .95rem; font-weight: 600; text-decoration: none; }
+.vl-photo-links a:hover, .vl-photo-links a:focus-visible{ text-decoration: underline; }
+@media (max-width:1000px){ .vl-photo-wrap{ align-items: flex-start; } }
