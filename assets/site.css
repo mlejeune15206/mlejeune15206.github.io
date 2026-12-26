@@ -1428,3 +1428,13 @@ h2[id], section[id]{ scroll-margin-top: 1.5rem; }
 .rg-stack .rg-sub, .rg-stack .rg-a{ color: #c6d8ea; }
 .rg-stack li{ border-top-color: rgba(255,255,255,.22); }
 .rg-stack .rg-f{ background: rgba(255,255,255,.1); color: #eef4fa; }
+/* Research figure: same dark blue, white and light blue as the Home figure */
+.ra{ background: #17395e; color: #eef4fa; }
+.ra .ra-kicker{ color: #a9cff0; }
+.ra .ra-title, .ra .ra-head{ color: #fff; }
+.ra-band, .ra-methods{ background: rgba(255,255,255,.09); }
+.ra-band li{ background: #fff; border-color: #fff; color: #17395e; }
+.ra-methods li{ background: #a9cff0; border-color: #d3e7f8; color: #17395e; }
+.ra-arrow svg path[stroke]{ stroke: #fff; }
+.ra-arrow svg path[fill]{ fill: #fff; }
+.ra .ra-note{ color: #c6d8ea; }
