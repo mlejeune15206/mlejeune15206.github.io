@@ -1418,3 +1418,13 @@ h2[id], section[id]{ scroll-margin-top: 1.5rem; }
 #quarto-sidebar ul.sidebar-section.depth2 .menu-text{ font-size: 14px; }
 #quarto-sidebar .sidebar-link.menu-current .menu-text{ color: #fff !important; font-weight: 700 !important; }
 .vl-bio p strong{ color: #2b4763; font-weight: 700; }
+/* Home figure: dark blue box, white and gold circles */
+.rg-wide text{ fill: #eef4fa; }
+.rg-wide .rg-t{ fill: #fff; }
+.rg-wide .rg-i{ fill: #c6d8ea; }
+.rg-wide .rg-n{ fill: #17395e; }
+.rg-stack{ background: #17395e; color: #eef4fa; }
+.rg-stack .rg-t{ color: #fff; }
+.rg-stack .rg-sub, .rg-stack .rg-a{ color: #c6d8ea; }
+.rg-stack li{ border-top-color: rgba(255,255,255,.22); }
+.rg-stack .rg-f{ background: rgba(255,255,255,.1); color: #eef4fa; }
