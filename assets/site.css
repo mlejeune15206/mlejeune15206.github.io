@@ -1412,3 +1412,8 @@ h2[id], section[id]{ scroll-margin-top: 1.5rem; }
 @media (max-width: 700px){ .editorial-list .award-row{ grid-template-columns: 1fr; row-gap: .4rem; } }
 @media (min-width: 1001px){ .rr-strip{ grid-template-columns: repeat(5,minmax(0,1fr)); } }
 .rr-strip{ margin: 0 0 1.6rem; padding-top: 0; }
+/* Left menu: second-level groups under Publications */
+#quarto-sidebar ul.depth1 .sidebar-item-toggle{ left: 131px; }
+#quarto-sidebar ul.sidebar-section.depth2{ margin: 0 0 .35rem 2px !important; padding: 0 0 0 11px !important; border-left: 1px solid rgba(255,255,255,.25); }
+#quarto-sidebar ul.sidebar-section.depth2 .menu-text{ font-size: 14px; }
+#quarto-sidebar .sidebar-link.menu-current .menu-text{ color: #fff !important; font-weight: 700 !important; }

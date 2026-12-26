@@ -79,6 +79,23 @@
 
   activateFromUrl('methodology', 'methodologies', 'methodology-filters');
   activateFromUrl('application', 'applications', 'application-filters');
+  activateFromUrl('status', 'statuses', 'status-filters');
+
+  // Left menu: highlight the submenu item that opened this list, and unfold its group.
+  if (window.location.search) {
+    document.querySelectorAll('#quarto-sidebar a.sidebar-link[href*="?"]').forEach(link => {
+      if (new URL(link.href).search !== window.location.search) return;
+      link.classList.add('menu-current');
+      link.setAttribute('aria-current', 'true');
+      const group = link.closest('ul.depth2');
+      if (!group) return;
+      group.classList.add('show');
+      document.querySelectorAll(`[data-bs-target="#${group.id}"]`).forEach(t => {
+        t.classList.remove('collapsed');
+        t.setAttribute('aria-expanded', 'true');
+      });
+    });
+  }
 
   // ?pub=<record id> shows one paper (used by the Awards & Honors page).
   const requestedPub = urlParams.get('pub');
