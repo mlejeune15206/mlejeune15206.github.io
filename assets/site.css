@@ -1281,7 +1281,7 @@ footer.footer,
   cursor: pointer;
 }
 @media (min-width: 1001px){
-  .vl-honors-strip{ grid-template-columns: repeat(5,minmax(0,1fr)); }
+  .vl-honors-strip{ grid-template-columns: repeat(4,minmax(0,1fr)); }
 }
 @media (min-width: 992px){
   #title-block-header{ padding-top: 1.6rem; }
