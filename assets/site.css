@@ -1378,3 +1378,30 @@ h2[id], section[id]{ scroll-margin-top: 1.5rem; }
   #quarto-sidebar .sidebar-item-toggle{ width: 36px; height: 38px; margin-top: -19px; }
   h2[id], section[id]{ scroll-margin-top: 4rem; }
 }
+/* Research: figure as real text, readable at every size */
+.ra{ background: #f6f9fc; border-radius: 12px; padding: 1.6rem 2rem 1.5rem; color: #334d67; }
+.ra p{ margin: 0; }
+.ra .ra-kicker{ font-size: .82rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #315f8a; }
+.ra .ra-title{ font-family: Georgia,'Times New Roman',serif; font-size: 1.45rem; font-weight: 700; line-height: 1.3; color: #17395e; margin: .3rem 0 1.1rem; }
+.ra-band{ background: #e5eef8; border-radius: 12px; padding: 1rem 1.2rem 1.2rem; }
+.ra-methods{ background: #e9edf6; margin: 0 2.4rem; }
+.ra .ra-head{ font-family: Georgia,'Times New Roman',serif; font-size: 1.12rem; font-weight: 700; color: #17395e; margin-bottom: .75rem; }
+.ra-band ul{ list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; }
+.ra-band li{ flex: 0 0 calc((100% - 2.25rem) / 4); display: flex; align-items: center; justify-content: center; text-align: center; min-height: 66px; margin: 0; padding: .55rem .6rem; background: #fff; border: 1.5px solid #315f8a; border-radius: 8px; font-size: .92rem; font-weight: 600; line-height: 1.35; }
+.ra-methods li{ flex-basis: calc((100% - 1.5rem) / 3); min-height: 54px; border-color: #b6c0d6; }
+.ra-arrow{ text-align: center; line-height: 0; padding: .3rem 0; }
+.ra .ra-note{ margin: 1.1rem auto 0; max-width: 780px; text-align: center; font-size: 1rem; font-style: italic; line-height: 1.5; color: #44658a; }
+@media (max-width: 1150px){ .ra-band li, .ra-methods li{ flex-basis: calc((100% - .75rem) / 2); } }
+@media (max-width: 600px){
+  .ra{ padding: 1.2rem .9rem; }
+  .ra-band{ padding: .9rem .8rem 1rem; }
+  .ra-methods{ margin: 0; }
+  .ra-band ul{ gap: .55rem; }
+  .ra-band li, .ra-methods li{ flex-basis: 100%; min-height: 46px; }
+}
+/* Research: larger text in the sections under the figure */
+.research-card p, .application-card-grid .research-card p, .research-program-grid .program-feature p, .methods-band p, .contribution-timeline p{ font-size: .98rem; line-height: 1.6; }
+.research-pub-link{ font-size: .93rem; }
+.program-feature .program-type, .contribution-timeline .contribution-theme{ font-size: .84rem; }
+.program-feature .program-tags{ font-size: .88rem; line-height: 1.5; }
+.contribution-timeline .award-mark{ font-size: .82rem; }
