@@ -1405,3 +1405,4 @@ h2[id], section[id]{ scroll-margin-top: 1.5rem; }
 .program-feature .program-type, .contribution-timeline .contribution-theme{ font-size: .84rem; }
 .program-feature .program-tags{ font-size: .88rem; line-height: 1.5; }
 .contribution-timeline .award-mark{ font-size: .82rem; }
+.vl-bio-label{ color: #17395e; font-weight: 700; }
