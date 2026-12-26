@@ -1446,3 +1446,7 @@ h2[id], section[id]{ scroll-margin-top: 1.5rem; }
 .vl-news li > span{ font-family: Georgia,'Times New Roman',serif; color: #315f8a; }
 .vl-news a{ color: #315f8a; font-weight: 600; text-underline-offset: .18em; }
 @media (max-width: 600px){ .vl-news li{ grid-template-columns: 1fr; gap: .1rem; } }
+/* Research strip: same dark blue as the figures */
+.research-philosophy{ background: #17395e !important; border: 0 !important; border-radius: 10px; }
+.research-philosophy span{ color: #fff !important; }
+.research-philosophy b{ color: #a9cff0 !important; }
