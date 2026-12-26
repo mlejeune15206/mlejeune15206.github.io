@@ -1438,14 +1438,15 @@ h2[id], section[id]{ scroll-margin-top: 1.5rem; }
 .ra-arrow svg path[stroke]{ stroke: #fff; }
 .ra-arrow svg path[fill]{ fill: #fff; }
 .ra .ra-note{ color: #c6d8ea; }
-/* Home: news list */
-.vl-news{ padding: 0 0 1.5rem; }
-.vl-news h2{ margin: 2.4rem 0 .6rem; }
+/* Home: compact news list under the picture */
+.vl-news{ margin-top: 1.5rem; }
+.vl-news h2{ margin: 0 0 .2rem; padding-bottom: .35rem; font-size: 1.2rem; border-bottom: 2px solid #17395e; }
 .vl-news ul{ list-style: none; margin: 0; padding: 0; }
-.vl-news li{ display: grid; grid-template-columns: 9.5rem minmax(0,1fr); gap: 1rem; margin: 0; padding: .7rem 0; border-bottom: 1px solid #dbe4ed; color: #405a72; }
-.vl-news li > span{ font-family: Georgia,'Times New Roman',serif; color: #315f8a; }
+.vl-news li{ margin: 0; padding: .5rem 0; border-bottom: 1px solid #dbe4ed; color: #405a72; font-size: .9rem; line-height: 1.4; }
+.vl-news li:last-child{ border-bottom: 0; }
+.vl-news li > span{ display: block; font-family: Georgia,'Times New Roman',serif; font-size: .88rem; color: #56708b; }
 .vl-news a{ color: #315f8a; font-weight: 600; text-underline-offset: .18em; }
-@media (max-width: 600px){ .vl-news li{ grid-template-columns: 1fr; gap: .1rem; } }
+@media (max-width: 1000px){ .vl-news li{ font-size: .96rem; } .vl-news li > span{ font-size: .9rem; } }
 /* Research strip: same dark blue as the figures */
 .research-philosophy{ background: #17395e !important; border: 0 !important; border-radius: 10px; }
 .research-philosophy span{ color: #fff !important; }
