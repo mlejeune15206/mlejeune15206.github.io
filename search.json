@@ -104,7 +104,7 @@
     "href": "research.html#modeling-reformulation-solution-methods",
     "title": "Research Overview",
     "section": "Modeling, Reformulation & Solution Methods",
-    "text": "Modeling, Reformulation & Solution Methods\n\n  \n    Reformulation & Approximation Methods\n    Exact mixed-integer reformulations · Boolean Reformulation Method · convexification · conification · relaxation / outer approximation · inner approximation\n  \n  \n    Network Optimization & Design\n    Location · capacity · protection · configuration · allocation · routing · assignment · resource deployment\n  \n  \n    Algorithmic Methods\n    Decomposition methods · cutting-planes algorithm · nonlinear and spatial branch-and-bound algorithm · bisection method · column generation method · outer approximation method · preprocessing technique · valid inequalities",
+    "text": "Modeling, Reformulation & Solution Methods\n\n  \n    Reformulation & Approximation Methods\n    Exact mixed-integer reformulations · Boolean Reformulation Method · convexification · conification · relaxation / outer approximation · inner approximation\n  \n  \n    Network Optimization & Design\n    Location · capacity · protection · configuration · allocation · routing · assignment · resource deployment\n  \n  \n    Algorithmic Methods\n    Decomposition · cutting plane · nonlinear and spatial branch-and-bound · bisection · column generation · outer approximation · preprocessing · valid inequality",
     "crumbs": [
       "Research Overview"
     ]
