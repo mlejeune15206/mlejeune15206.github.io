@@ -307,7 +307,7 @@ window.PUBLICATIONS = [
     "year": 2025,
     "title": "Relaxations for Probabilistically Constrained Stochastic Programming Problems: Review and Extensions",
     "venue": "Annals of Operations Research",
-    "citation_details": "354, 1227–1248. With A. Prekopa.",
+    "citation_details": "354, 1227–1248. With A. Prékopa.",
     "publication_type": "journal_article",
     "methodologies": [
       "Stochastic Programming",
@@ -325,7 +325,7 @@ window.PUBLICATIONS = [
     "id": "lejeune-2025-relaxations-for-probabilistically-constrained-stochastic-pro",
     "authors": [
       "Miguel A. Lejeune",
-      "A. Prekopa"
+      "A. Prékopa"
     ],
     "keywords": [],
     "doi": "10.1007/s10479-018-2934-8",
@@ -612,7 +612,7 @@ window.PUBLICATIONS = [
   {
     "cv_number": 19,
     "year": 2023,
-    "title": "Liquidity-constrained Index Tracking Optimization Models",
+    "title": "Liquidity-Constrained Index Tracking Optimization Models",
     "venue": "Annals of Operations Research",
     "citation_details": "330, 73–118. With E.B.F. Vieira, T.P. Filomena, L.R. Sant'Anna.",
     "publication_type": "journal_article",
@@ -1629,7 +1629,7 @@ window.PUBLICATIONS = [
     "year": 2014,
     "title": "Threshold Boolean Form for Joint Probabilistic Constraints with Random Technology Matrix",
     "venue": "Mathematical Programming",
-    "citation_details": "147 (1–2), 391–427. With A. Kogan.",
+    "citation_details": "147(1–2), 391–427. With A. Kogan.",
     "publication_type": "journal_article",
     "methodologies": [
       "Stochastic Programming",
@@ -2558,9 +2558,9 @@ window.PUBLICATIONS = [
   {
     "cv_number": 82,
     "year": 2025,
-    "title": "UAV Search and Routing Planning In a Disaster Area",
+    "title": "UAV Search and Routing Planning in a Disaster Area",
     "venue": "Proceedings of the 12th Triennial Symposium on Transportation Analysis (TRISTAN XII)",
-    "citation_details": ", 22–25. Okinawa, Japan. With N. Oladzad, E. Jose, R. Batta.",
+    "citation_details": "22–25. Okinawa, Japan. With N. Oladzad, E. Jose, R. Batta.",
     "publication_type": "conference_proceeding",
     "methodologies": [],
     "optimization_structure": [
@@ -2593,7 +2593,7 @@ window.PUBLICATIONS = [
     "year": 2025,
     "title": "Prompt and Reliable Medical Evacuation with Air Ambulances",
     "venue": "Proceedings of the 12th Triennial Symposium on Transportation Analysis (TRISTAN XII)",
-    "citation_details": ", 482–484. Okinawa, Japan. With F. Margot, A.D. de Oliveira.",
+    "citation_details": "482–484. Okinawa, Japan. With F. Margot, A.D. de Oliveira.",
     "publication_type": "conference_proceeding",
     "methodologies": [
       "Stochastic Programming",
@@ -2792,7 +2792,7 @@ window.PUBLICATIONS = [
     "year": 2017,
     "title": "Dynamic Portfolio Optimization with Risk-Aversion Adjustment Utilizing Technical Indicators",
     "venue": "20th International Conference on Information Fusion Proceedings",
-    "citation_details": ", Xi'an, China, 1787–1794. With R. Ji, S. Prasad.",
+    "citation_details": "Xi'an, China, 1787–1794. With R. Ji, S. Prasad.",
     "publication_type": "conference_proceeding",
     "methodologies": [
       "Stochastic Programming"
