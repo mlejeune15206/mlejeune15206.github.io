@@ -1,3 +1,3 @@
 # Miguel A. Lejeune
 
-Academic website: https://mlejeune15206.github.io
+Academic website: https://miguellejeune.com
