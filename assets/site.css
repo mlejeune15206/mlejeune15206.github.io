@@ -1462,3 +1462,5 @@ h2[id], section[id]{ scroll-margin-top: 1.5rem; }
   .vl-news{ margin-top: 1.1rem; }
   .vl-news li{ padding: .38rem 0; }
 }
+/* Left menu: this long submenu item takes two lines, inside the blue margin */
+#quarto-sidebar a.sidebar-link[href$="#mentoring"] .menu-text{ display: inline-block; width: 190px; white-space: normal; line-height: 1.3; }
