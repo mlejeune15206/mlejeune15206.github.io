@@ -2,61 +2,71 @@
   {
     "objectID": "teaching.html",
     "href": "teaching.html",
-    "title": "Teaching",
+    "title": "Teaching & Mentoring",
     "section": "",
     "text": "Stochastic Optimization\nComputational Optimization\nStochastic Programming\nStochastic Processes",
     "crumbs": [
-      "Teaching"
+      "Teaching & Mentoring"
     ]
   },
   {
     "objectID": "teaching.html#phd-courses",
     "href": "teaching.html#phd-courses",
-    "title": "Teaching",
+    "title": "Teaching & Mentoring",
     "section": "",
     "text": "Stochastic Optimization\nComputational Optimization\nStochastic Programming\nStochastic Processes",
     "crumbs": [
-      "Teaching"
+      "Teaching & Mentoring"
     ]
   },
   {
     "objectID": "teaching.html#mba-courses",
     "href": "teaching.html#mba-courses",
-    "title": "Teaching",
+    "title": "Teaching & Mentoring",
     "section": "MBA Courses",
     "text": "MBA Courses\n\nJudgment, Uncertainty, and Decisions\nDecision Making and Data Analysis (in-class and online)\nSupply Chain Risk and Analytics\nProbability and Decision Making (in-class and online)\nOptimization Methods in Finance\nAdvanced Decision Making and Simulation",
     "crumbs": [
-      "Teaching"
+      "Teaching & Mentoring"
     ]
   },
   {
     "objectID": "teaching.html#masters-courses",
     "href": "teaching.html#masters-courses",
-    "title": "Teaching",
+    "title": "Teaching & Mentoring",
     "section": "Master’s Courses",
     "text": "Master’s Courses\n\nComputational Optimization\nSupply Chain Risk and Analytics\nOptimization Models for Decision Making (in-class and online)\nOptimization Methods in Finance (in-class and hybrid)",
     "crumbs": [
-      "Teaching"
+      "Teaching & Mentoring"
     ]
   },
   {
     "objectID": "teaching.html#undergraduate-courses",
     "href": "teaching.html#undergraduate-courses",
-    "title": "Teaching",
+    "title": "Teaching & Mentoring",
     "section": "Undergraduate Courses",
     "text": "Undergraduate Courses\n\nOperations Management (in-class and online)\nManagement Science\nManagerial Decision Models and Simulation\nProduction and Operations Management\nAdvanced Marketing Management (co-instructor)",
     "crumbs": [
-      "Teaching"
+      "Teaching & Mentoring"
     ]
   },
   {
     "objectID": "teaching.html#international-specialized-teaching",
     "href": "teaching.html#international-specialized-teaching",
-    "title": "Teaching",
+    "title": "Teaching & Mentoring",
     "section": "International & Specialized Teaching",
     "text": "International & Specialized Teaching\nUniversidade Federal do Rio Grande do Sul, Porto Alegre, Brazil\n\nWorkshop in Stochastic Programming\n\nUniversity of Copenhagen, Copenhagen, Denmark\n\nThird Copenhagen Ph.D. School on Stochastic Programming — Chance-Constrained Stochastic Programming",
     "crumbs": [
-      "Teaching"
+      "Teaching & Mentoring"
+    ]
+  },
+  {
+    "objectID": "teaching.html#mentoring",
+    "href": "teaching.html#mentoring",
+    "title": "Teaching & Mentoring",
+    "section": "Mentoring Ph.D. Students & Postdocs",
+    "text": "Mentoring Ph.D. Students & Postdocs\nMentoring and advising Ph.D. students and postdoctoral researchers is one of my key activities. We work together on research problems in optimization and decision-making under uncertainty, and many of my journal articles are co-authored with them.\n\nProspective Ph.D. and Postdoctoral Students\nI welcome inquiries from motivated students and postdoctoral researchers interested in optimization, stochastic programming, and decision-making under uncertainty, with applications in areas such as healthcare, energy, and logistics. A strong background in mathematics and programming is important. Please email me your CV, a short description of your research interests, and, for Ph.D. applicants, your transcripts.",
+    "crumbs": [
+      "Teaching & Mentoring"
     ]
   },
   {
@@ -72,81 +82,71 @@
   {
     "objectID": "research.html",
     "href": "research.html",
-    "title": "Research",
+    "title": "Research Overview",
     "section": "",
-    "text": "My research focuses on optimization modeling and methodological developments for decision-making under uncertainty, together with the reformulations and algorithms needed to make the resulting models computationally tractable and applicable in practice.\n\n  \n    Stochastic & Chance-Constrained Programming\n    Distributionally Robust Optimization\n    Decision-Dependent Uncertainty\n    Queueing Optimization\n  \n\n  I am particularly interested in these four methodological areas. My research frequently draws on real-world data from high-impact application domains—including healthcare, energy and infrastructure, transportation and logistics, disaster and humanitarian response, military and security operations, finance and risk, and supply chains—to develop, calibrate, and evaluate decision models for complex operational systems.\n\n  \n    Modeling & Methodology\n    ↔\n    Reformulations & Algorithms\n    ↔\n    High-Impact Applications\n  \n\n  A defining feature of my research is the close and bidirectional interaction among these three dimensions. Challenging real-world problems motivate new models and methodological questions, while advances in modeling and methodology create new computational challenges. I develop reformulations and specialized algorithms to make these models computationally tractable and applicable to problems of practical relevance and scale. In turn, their application to complex real-world systems reveals new modeling and computational challenges, stimulating further methodological developments.\n\n  This interplay between theory, computation, and application is central to my research, with the objective of developing theoretically rigorous and computationally efficient models that support reliable and actionable decision-making across a broad range of high-impact application domains.",
+    "text": "My research focuses on optimization modeling and methodological developments for decision-making under uncertainty, together with the reformulations and algorithms needed to make the resulting models computationally tractable and applicable in practice.\n\n  My research frequently draws on real-world data from high-impact application domains—including healthcare, energy and infrastructure, transportation and logistics, disaster and humanitarian response, military and security operations, finance and risk, and supply chains—to develop, calibrate, and evaluate decision models for complex operational systems.\n\n  \n    Modeling & Methodology\n    ↔\n    Reformulations & Algorithms\n    ↔\n    High-Impact Applications\n  \n\n  A defining feature of my research is the close and bidirectional interaction among these three dimensions. Challenging real-world problems motivate new models and methodological questions, while advances in modeling and methodology create new computational challenges. I develop reformulations and specialized algorithms to make these models computationally tractable and applicable to problems of practical relevance and scale. In turn, their application to complex real-world systems reveals new modeling and computational challenges, stimulating further methodological developments.\n\n  This interplay between theory, computation, and application is central to my research, with the objective of developing theoretically rigorous and computationally efficient models that support reliable and actionable decision-making across a broad range of high-impact application domains.",
     "crumbs": [
-      "Research"
+      "Research Overview"
     ]
   },
   {
     "objectID": "research.html#core-research-methodologies",
     "href": "research.html#core-research-methodologies",
-    "title": "Research",
+    "title": "Research Overview",
     "section": "Core Research Methodologies",
     "text": "Core Research Methodologies\n\n  \n    Stochastic & Chance-Constrained Programming\n    I develop stochastic and chance-constrained models for decision-making under uncertainty, with a major focus on joint chance constraints involving exogenous and decision-dependent uncertainties. My work includes Boolean and disjunctive modeling approaches, exact mixed-integer reformulations, relaxations, and specialized solution methods for complex probabilistically constrained models.\n    View related publications →\n  \n  \n    Distributionally Robust Optimization\n    I study decision problems in which the underlying probability distribution is not known precisely and decisions must account for a family of plausible distributions. My research considers ambiguity sets based on Wasserstein distance, divergence measures, and moment information, including decision-dependent ambiguity sets, and develops tractable reformulations for distributionally robust expectation-based and chance-constrained models.\n    View related publications →\n  \n  \n    Decision-Dependent Uncertainty\n    I study optimization problems in which decisions influence the uncertainty affecting the decision environment, including decision-dependent probabilities, support, distributional parameters, and ambiguity sets. My research develops modeling frameworks and tractable reformulations that explicitly capture these endogenous relationships and their implications for optimal decisions across stochastic, chance-constrained, and distributionally robust optimization.\n    View related publications →\n  \n  \n    Queueing & Service-System Optimization\n    I integrate queueing relationships into strategic and operational optimization models involving congestion, capacity, resource availability, waiting and response times, and network design. My research includes queueing models with decision-dependent uncertainty and probabilistic service requirements, together with convexification and reformulation techniques for solving the resulting fractional and nonconvex mixed-integer models at practically relevant scales.\n    View related publications →",
     "crumbs": [
-      "Research"
+      "Research Overview"
     ]
   },
   {
     "objectID": "research.html#modeling-reformulation-solution-methods",
     "href": "research.html#modeling-reformulation-solution-methods",
-    "title": "Research",
+    "title": "Research Overview",
     "section": "Modeling, Reformulation & Solution Methods",
     "text": "Modeling, Reformulation & Solution Methods\n\n  \n    Reformulation & Approximation Methods\n    Exact mixed-integer reformulations · Boolean Reformulation Method · convexification · conification · relaxation / outer approximation · inner approximation\n  \n  \n    Network Optimization & Design\n    Location · capacity · protection · configuration · allocation · routing · assignment · resource deployment\n  \n  \n    Algorithmic Methods\n    Decomposition methods · cutting-planes algorithm · nonlinear and spatial branch-and-bound algorithm · bisection method · column generation method · outer approximation method · preprocessing technique · valid inequalities",
     "crumbs": [
-      "Research"
+      "Research Overview"
     ]
   },
   {
     "objectID": "research.html#application-domains",
     "href": "research.html#application-domains",
-    "title": "Research",
+    "title": "Research Overview",
     "section": "Application Domains",
     "text": "Application Domains\n\n  \n    Healthcare & Medical Operations\n    Emergency medical services · medical evacuation · healthcare delivery · resource allocation\n    View related publications →\n  \n  \n    Energy, Infrastructure & Resilience\n    Wildfire resilience · power systems · infrastructure protection · resource deployment\n    View related publications →\n  \n  \n    Transportation & Logistics\n    Network design · mobility systems · fleet planning · routing and delivery\n    View related publications →\n  \n  \n    Disaster & Humanitarian Response\n    Disaster preparedness · victim search and evacuation · search and rescue · resource prepositioning\n    View related publications →\n  \n  \n    Military & Security Operations\n    Medical evacuation · search and detection · threat response · resource deployment\n    View related publications →\n  \n  \n    Finance & Risk\n    Portfolio optimization · trading requirements · credit risk and ratings · risk management\n    View related publications →\n  \n  \n    Supply Chain & Operations\n    Service-level requirements · fill-rate and ready-rate models · inventory · resource allocation\n    View related publications →",
     "crumbs": [
-      "Research"
+      "Research Overview"
     ]
   },
   {
     "objectID": "research.html#current-research-programs",
     "href": "research.html#current-research-programs",
-    "title": "Research",
+    "title": "Research Overview",
     "section": "Current Research Programs",
     "text": "Current Research Programs\nMy current research portfolio combines methodology-driven programs, focused primarily on advances in optimization modeling, reformulation, and algorithms, with application-driven programs, in which complex real-world decision problems motivate new methodological and computational developments. The two are closely interconnected, with methodological advances enabling new applications and application challenges generating new methodological questions.\n\nMethodology-Driven Programs\n\n  \n    Methodology-driven\n    Stochastic Programming & Distributionally Robust Optimization under Decision-Dependent Uncertainty\n    I develop stochastic, chance-constrained, and distributionally robust optimization models in which decisions influence the uncertainty affecting the system. This research considers multiple forms of decision-dependent uncertainty, including decision-dependent probabilities, support, distributional parameters, and ambiguity sets. A central focus is on understanding the mathematical structure induced by these endogenous relationships and developing exact or tractable reformulations and solution methods that make the resulting models computationally accessible.\n    Stochastic Programming · Chance-Constrained Programming · Distributionally Robust Optimization · Decision-Dependent Uncertainty\n  \n  \n    Methodology-driven\n    Queueing-Based Optimization: Modeling, Reformulations & Algorithms\n    I develop optimization models that integrate queueing relationships with strategic and operational decisions involving network design, capacity, resource allocation, congestion, and service performance. My research addresses queueing systems with features such as decision-dependent service characteristics, endogenous resource availability, and probabilistic service requirements. A central focus is on deriving exact reformulations, convexifications, and specialized algorithms for the resulting fractional, nonlinear, and mixed-integer optimization models, enabling their solution at practically relevant scales.\n    Queueing Optimization · Network Design · Convexification & Reformulation · Specialized Algorithms\n  \n\n\n\nApplication-Driven Programs\n\n  \n    Application-driven\n    Wildfire Resilience & Power Systems\n    I develop optimization models for improving the resilience and operation of electric power systems exposed to wildfire risk. A central challenge is that power-system decisions can themselves influence risk—for example, power flows and network configurations may affect line-failure probabilities and wildfire ignition risk. My research develops stochastic and chance-constrained models with decision-dependent uncertainty, together with dependence models, reformulations, and computational methods for supporting reliable power-system operations under wildfire threats.\n  \n  \n    Application-driven\n    Healthcare & Time-Critical Service Systems\n    I develop optimization models for the design and operation of healthcare systems in which timely access to care, congestion, resource availability, and service reliability critically affect patient outcomes. My research addresses emergency medical response, cardiac arrest and overdose response, medical and patient evacuation, critical-care capacity and epidemic mitigation, and the location and allocation of healthcare resources.\n  \n  \n    Application-driven\n    Infrastructure Protection & Resilience\n    I develop optimization models for the protection, design, and resilient operation of critical infrastructure systems and community assets exposed to uncertain hazards, failures, and disruptions. My research addresses both long-term strategic protection and investment decisions and operational management, with particular emphasis on transportation networks and electric power systems.\n  \n  \n    Application-driven\n    Search, Detection & Response under Uncertainty\n    I develop optimization models and algorithms for search, detection, rescue, evacuation, and response operations in environments characterized by uncertainty, imperfect information, and limited resources. Applications include disaster management, humanitarian response, and security, from multi-agent target search to adaptive and coordinated UAV search for disaster victims.",
     "crumbs": [
-      "Research"
+      "Research Overview"
     ]
   },
   {
     "objectID": "research.html#selected-research-contributions",
     "href": "research.html#selected-research-contributions",
-    "title": "Research",
+    "title": "Research Overview",
     "section": "Selected Research Contributions",
     "text": "Selected Research Contributions\n\n  \n    Chance-Constrained Programming\n    Operations Research · 2016\n    “Solving Chance Constrained Problems with Random Technology Matrix and Stochastic Quadratic Inequalities.”\n    INFORMS Journal on Computing · 2026\n    “Stochastic Optimization Model with Exogenous and Decision-Dependent Uncertainty for Medical Evacuation.”\n  \n  \n    Queueing Optimization · Healthcare\n    Operations Research · 2025 2026 Telecommunications & Network Analytics Best Paper Award 2025 TSL Best Paper Award\n    “Drone-Delivery Network for Opioid Overdose—Nonlinear Integer Queueing-Optimization Models and Methods.”\n  \n  \n    Decision-Dependent Uncertainty\n    Mathematical Programming · 2026\n    “Stochastic Programming and Distributionally Robust Optimization with Decision-Dependent Uncertainty.”\n  \n  \n    Stochastic Programming under Decision-Dependent Uncertainty · Medical Evacuation\n    Management Science · 2018 Koopman Award\n    “Aeromedical Battlefield Evacuation under Endogenous Uncertainty in Casualty Delivery Times.”\n  \n  \n    Distributionally Robust Optimization under Decision-Dependent Uncertainty\n    INFORMS Journal on Computing · 2022\n    “Distributionally Robust Optimization under Decision-Dependent Ambiguity Set with Applications to Machine Scheduling and Humanitarian Logistics.”\n  \n  \n    Distributionally Robust Optimization\n    Journal of Global Optimization · 2021 Best Paper Award\n    “Data-Driven Distributionally Robust Chance-Constrained Optimization with Wasserstein Metric.”\n  \n  \n    Search & Detection\n    Naval Research Logistics · 2024\n    “Multi-Agent Search for a Moving and Camouflaging Target.”",
     "crumbs": [
-      "Research"
+      "Research Overview"
     ]
   },
   {
     "objectID": "research.html#research-recognition",
     "href": "research.html#research-recognition",
-    "title": "Research",
+    "title": "Research Overview",
     "section": "Research Recognition",
     "text": "Research Recognition\n\n  2026Best Paper AwardINFORMS Technical Section on Telecommunications and Network Analytics\n  2025Best Paper AwardINFORMS Transportation Science and Logistics Society\n  2024Excellence Research Award in Applied MathematicsWashington Academy of Sciences\n  2022Best Paper AwardJournal of Global Optimization\n  2019Koopman AwardINFORMS Military and Security Applications Society\n\nExplore the complete publication record →    Funded Research – Grants →    All awards and honors →",
     "crumbs": [
-      "Research"
-    ]
-  },
-  {
-    "objectID": "research.html#prospective-ph.d.-students",
-    "href": "research.html#prospective-ph.d.-students",
-    "title": "Research",
-    "section": "Prospective Ph.D. and Postdoctoral Students",
-    "text": "Prospective Ph.D. and Postdoctoral Students\nI welcome inquiries from motivated students interested in optimization, stochastic programming, and decision-making under uncertainty, with applications in areas such as healthcare, energy, and logistics. A strong background in mathematics and programming is important. Please email me your CV, your transcripts, and a short description of your research interests.",
-    "crumbs": [
-      "Research"
+      "Research Overview"
     ]
   },
   {
