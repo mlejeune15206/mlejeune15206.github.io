@@ -1468,3 +1468,5 @@ h2[id], section[id]{ scroll-margin-top: 1.5rem; }
 .ra-band li{ padding-left: .3rem; padding-right: .3rem; }
 @media (min-width: 1151px) and (max-width: 1299px){ .ra-band:not(.ra-methods) li{ flex-basis: calc((100% - .75rem) / 2); } }
 @media (min-width: 1300px) and (max-width: 1365px){ .ra-band li{ font-size: .86rem; } }
+/* Research figure: closing sentence in bold, not italic */
+.ra .ra-note{ font-style: normal; font-weight: 700; color: #fff; }
