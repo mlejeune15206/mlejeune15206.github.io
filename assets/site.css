@@ -1453,3 +1453,12 @@ h2[id], section[id]{ scroll-margin-top: 1.5rem; }
 .research-philosophy b{ color: #a9cff0 !important; }
 /* Home: keep the hidden link icon from pushing the centered heading to the left */
 .vl-home-research-signature h2 .anchorjs-link{ position: absolute; }
+/* Home: less white space above the research heading */
+.vl-home-hero{ padding-bottom: .9rem; }
+.vl-home-research-signature{ margin-top: .6rem; }
+@media (min-width: 1001px){
+  .vl-photo-links{ margin-top: .6rem; }
+  .vl-photo-links a{ padding: .22rem 0; }
+  .vl-news{ margin-top: 1.1rem; }
+  .vl-news li{ padding: .38rem 0; }
+}
