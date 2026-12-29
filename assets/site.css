@@ -1464,3 +1464,7 @@ h2[id], section[id]{ scroll-margin-top: 1.5rem; }
 }
 /* Left menu: this long submenu item takes two lines, inside the blue margin */
 #quarto-sidebar a.sidebar-link[href$="#mentoring"] .menu-text{ display: inline-block; width: 190px; white-space: normal; line-height: 1.3; }
+/* Research figure: every box stays on two lines at most */
+.ra-band li{ padding-left: .3rem; padding-right: .3rem; }
+@media (min-width: 1151px) and (max-width: 1299px){ .ra-band:not(.ra-methods) li{ flex-basis: calc((100% - .75rem) / 2); } }
+@media (min-width: 1300px) and (max-width: 1365px){ .ra-band li{ font-size: .86rem; } }
