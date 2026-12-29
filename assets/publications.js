@@ -63,6 +63,27 @@
   addChips('application-filters', applicationDisplay, 'applications');
   addChips('status-filters', statusDisplay, 'statuses', 'key');
 
+  // "All publications": first option; removes every filter and the search text.
+  const allChip = document.createElement('button');
+  allChip.type = 'button';
+  allChip.className = 'filter-chip';
+  allChip.textContent = 'All publications';
+  allChip.addEventListener('click', clearAll);
+  const statusBox = document.getElementById('status-filters');
+  if (statusBox) statusBox.prepend(allChip);
+
+  function clearAll() {
+    state.methodologies.clear(); state.applications.clear(); state.statuses.clear(); state.query = ''; state.pubId = '';
+    if (search) search.value = '';
+    document.querySelectorAll('.filter-chip.active').forEach(x => x.classList.remove('active'));
+    render();
+  }
+
+  function markAllChip() {
+    const filtered = state.methodologies.size || state.applications.size || state.statuses.size || state.query || state.pubId;
+    allChip.classList.toggle('active', !filtered);
+  }
+
 
   // v21: preselect filters requested from the Research page.
   const urlParams = new URLSearchParams(window.location.search);
@@ -113,12 +134,7 @@
     });
   }
   if (clear) {
-    clear.addEventListener('click', () => {
-      state.methodologies.clear(); state.applications.clear(); state.statuses.clear(); state.query = ''; state.pubId = '';
-      if (search) search.value = '';
-      document.querySelectorAll('.filter-chip.active').forEach(x => x.classList.remove('active'));
-      render();
-    });
+    clear.addEventListener('click', clearAll);
   }
 
   function selectedDef(labels, defs) {
@@ -209,6 +225,7 @@
   }
 
   function render() {
+    markAllChip();
     const filtered = numberedPubs.filter(matches);
     count.textContent = `Showing ${filtered.length} of ${numberedPubs.length} publications`;
     if (state.pubId) {

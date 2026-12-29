@@ -215,6 +215,12 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./publications.html?status=all" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">All Publications</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./publications.html?status=selected" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Featured</span></a>
   </div>
@@ -456,32 +462,32 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div id="pub-explorer" class="pub-explorer">
+  <div class="filter-group">
+    <div class="filter-label">By methodology</div>
+    <div id="methodology-filters" class="filter-chips"></div>
+  </div>
+
+  <div class="filter-group">
+    <div class="filter-label">By application domain</div>
+    <div id="application-filters" class="filter-chips"></div>
+  </div>
+
+  <div class="filter-group compact">
+    <div class="filter-label">By publication status</div>
+    <div id="status-filters" class="filter-chips"></div>
+  </div>
+
   <div class="pub-search-row">
     <label for="pub-search">Search publications</label>
     <input id="pub-search" type="search" placeholder="Search title, venue, coauthors, or keyword…" autocomplete="off">
     <button id="clear-filters" type="button">Clear filters</button>
   </div>
 
-  <div class="filter-group">
-    <div class="filter-label">Methodology</div>
-    <div id="methodology-filters" class="filter-chips"></div>
-  </div>
-
-  <div class="filter-group">
-    <div class="filter-label">Application domain</div>
-    <div id="application-filters" class="filter-chips"></div>
-  </div>
-
-  <div class="filter-group compact">
-    <div class="filter-label">Publication status</div>
-    <div id="status-filters" class="filter-chips"></div>
-  </div>
-
   <div id="pub-count" class="pub-count" aria-live="polite"></div>
   <div id="publication-list" class="publication-list"></div>
 </div>
 <script src="assets/publications-data.js?v=5de904af"></script>
-<script src="assets/publications.js?v=9a5043df"></script>
+<script src="assets/publications.js?v=adc5d0ce"></script>
 
 
 
