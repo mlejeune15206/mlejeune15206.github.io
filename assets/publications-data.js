@@ -489,7 +489,8 @@ window.PUBLICATIONS = [
     "algorithms": [],
     "applications": [
       "Energy",
-      "Infrastructure & Resilience"
+      "Infrastructure & Resilience",
+      "Wildfire Risk & Resilience"
     ],
     "status": "published",
     "selected": false,
@@ -3152,7 +3153,8 @@ window.PUBLICATIONS = [
     "algorithms": [],
     "applications": [
       "Energy",
-      "Infrastructure & Resilience"
+      "Infrastructure & Resilience",
+      "Wildfire Risk & Resilience"
     ],
     "status": "under_review",
     "selected": false,

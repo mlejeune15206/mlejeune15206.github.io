@@ -13,6 +13,7 @@
   const applicationDisplay = [
     { label: 'Healthcare & Medical Operations', matches: ['Healthcare & Medical Operations'] },
     { label: 'Energy, Infrastructure & Resilience', matches: ['Energy', 'Infrastructure & Resilience', 'Energy, Infrastructure & Resilience'] },
+    { label: 'Wildfire Risk & Resilience', matches: ['Wildfire Risk & Resilience'] },
     { label: 'Transportation & Logistics', matches: ['Transportation & Logistics'] },
     { label: 'Disaster & Humanitarian Response', matches: ['Disaster & Humanitarian Response'] },
     { label: 'Military & Security Operations', matches: ['Military & Security Operations'] },
