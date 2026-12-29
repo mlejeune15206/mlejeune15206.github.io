@@ -21,7 +21,7 @@
   ];
 
   const statusDisplay = [
-    { label: 'Selected', key: 'selected' },
+    { label: 'Featured', key: 'selected' },
     { label: 'Award-winning', key: 'award' },
     { label: 'Journal articles', key: 'journal' },
     { label: 'Manuscripts under review', key: 'review' }
