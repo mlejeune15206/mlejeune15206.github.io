@@ -163,12 +163,6 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./research.html#selected-research-contributions" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Selected Contributions</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
   <a href="./research.html#research-recognition" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Research Recognition</span></a>
   </div>
@@ -636,48 +630,6 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </section>
 </section>
-<section id="selected-research-contributions" class="level2">
-<h2 class="anchored" data-anchor-id="selected-research-contributions">Selected Research Contributions</h2>
-<div class="contribution-timeline">
-  <article>
-    <div class="contribution-theme">Chance-Constrained Programming</div>
-    <h3 class="anchored">Operations Research · 2016</h3>
-    <p>“Solving Chance Constrained Problems with Random Technology Matrix and Stochastic Quadratic Inequalities.”</p>
-    <h3 class="contribution-second anchored">INFORMS Journal on Computing · 2026</h3>
-    <p>“Stochastic Optimization Model with Exogenous and Decision-Dependent Uncertainty for Medical Evacuation.”</p>
-  </article>
-  <article>
-    <div class="contribution-theme">Queueing Optimization · Healthcare</div>
-    <h3 class="anchored">Operations Research · 2025 <span class="award-mark">2026 Telecommunications &amp; Network Analytics Best Paper Award</span> <span class="award-mark">2025 TSL Best Paper Award</span></h3>
-    <p>“Drone-Delivery Network for Opioid Overdose—Nonlinear Integer Queueing-Optimization Models and Methods.”</p>
-  </article>
-  <article>
-    <div class="contribution-theme">Decision-Dependent Uncertainty</div>
-    <h3 class="anchored">Mathematical Programming · 2026</h3>
-    <p>“Stochastic Programming and Distributionally Robust Optimization with Decision-Dependent Uncertainty.”</p>
-  </article>
-  <article>
-    <div class="contribution-theme">Stochastic Programming under Decision-Dependent Uncertainty · Medical Evacuation</div>
-    <h3 class="anchored">Management Science · 2018 <span class="award-mark">Koopman Award</span></h3>
-    <p>“Aeromedical Battlefield Evacuation under Endogenous Uncertainty in Casualty Delivery Times.”</p>
-  </article>
-  <article>
-    <div class="contribution-theme">Distributionally Robust Optimization under Decision-Dependent Uncertainty</div>
-    <h3 class="anchored">INFORMS Journal on Computing · 2022</h3>
-    <p>“Distributionally Robust Optimization under Decision-Dependent Ambiguity Set with Applications to Machine Scheduling and Humanitarian Logistics.”</p>
-  </article>
-  <article>
-    <div class="contribution-theme">Distributionally Robust Optimization</div>
-    <h3 class="anchored">Journal of Global Optimization · 2021 <span class="award-mark">Best Paper Award</span></h3>
-    <p>“Data-Driven Distributionally Robust Chance-Constrained Optimization with Wasserstein Metric.”</p>
-  </article>
-  <article>
-    <div class="contribution-theme">Search &amp; Detection</div>
-    <h3 class="anchored">Naval Research Logistics · 2024</h3>
-    <p>“Multi-Agent Search for a Moving and Camouflaging Target.”</p>
-  </article>
-</div>
-</section>
 <section id="research-recognition" class="level2">
 <h2 class="anchored" data-anchor-id="research-recognition">Research Recognition</h2>
 <div class="vl-honors-strip rr-strip">
@@ -687,9 +639,10 @@ ul.task-list li input[type="checkbox"] {
   <div><span>2022</span><strong>Best Paper Award</strong><small>Journal of Global Optimization</small></div>
   <div><span>2019</span><strong>Koopman Award</strong><small>INFORMS Military and Security Applications Society</small></div>
 </div>
-<p class="section-link"><a href="publications.html">Explore the complete publication record →</a> &nbsp;&nbsp; <a href="projects.html">Funded Research – Grants →</a> &nbsp;&nbsp; <a href="awards.html">All awards and honors →</a></p>
+<p class="section-link"><a href="publications.html?status=selected">Featured publications →</a> &nbsp;&nbsp; <a href="publications.html?status=all">All publications →</a> &nbsp;&nbsp; <a href="projects.html">Funded Research – Grants →</a> &nbsp;&nbsp; <a href="awards.html">All awards and honors →</a></p>
 <script>
-// The note for prospective students moved to the Teaching & Mentoring page: forward old links.
+// Two sections moved to other pages: forward old links to them.
+if (location.hash === "#selected-research-contributions") location.replace("publications.html?status=selected");
 if (location.hash === "#prospective-ph.d.-students") location.replace("teaching.html" + location.hash);
 </script>
 

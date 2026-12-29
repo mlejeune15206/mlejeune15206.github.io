@@ -130,21 +130,11 @@
     ]
   },
   {
-    "objectID": "research.html#selected-research-contributions",
-    "href": "research.html#selected-research-contributions",
-    "title": "Research Overview",
-    "section": "Selected Research Contributions",
-    "text": "Selected Research Contributions\n\n  \n    Chance-Constrained Programming\n    Operations Research · 2016\n    “Solving Chance Constrained Problems with Random Technology Matrix and Stochastic Quadratic Inequalities.”\n    INFORMS Journal on Computing · 2026\n    “Stochastic Optimization Model with Exogenous and Decision-Dependent Uncertainty for Medical Evacuation.”\n  \n  \n    Queueing Optimization · Healthcare\n    Operations Research · 2025 2026 Telecommunications & Network Analytics Best Paper Award 2025 TSL Best Paper Award\n    “Drone-Delivery Network for Opioid Overdose—Nonlinear Integer Queueing-Optimization Models and Methods.”\n  \n  \n    Decision-Dependent Uncertainty\n    Mathematical Programming · 2026\n    “Stochastic Programming and Distributionally Robust Optimization with Decision-Dependent Uncertainty.”\n  \n  \n    Stochastic Programming under Decision-Dependent Uncertainty · Medical Evacuation\n    Management Science · 2018 Koopman Award\n    “Aeromedical Battlefield Evacuation under Endogenous Uncertainty in Casualty Delivery Times.”\n  \n  \n    Distributionally Robust Optimization under Decision-Dependent Uncertainty\n    INFORMS Journal on Computing · 2022\n    “Distributionally Robust Optimization under Decision-Dependent Ambiguity Set with Applications to Machine Scheduling and Humanitarian Logistics.”\n  \n  \n    Distributionally Robust Optimization\n    Journal of Global Optimization · 2021 Best Paper Award\n    “Data-Driven Distributionally Robust Chance-Constrained Optimization with Wasserstein Metric.”\n  \n  \n    Search & Detection\n    Naval Research Logistics · 2024\n    “Multi-Agent Search for a Moving and Camouflaging Target.”",
-    "crumbs": [
-      "Research Overview"
-    ]
-  },
-  {
     "objectID": "research.html#research-recognition",
     "href": "research.html#research-recognition",
     "title": "Research Overview",
     "section": "Research Recognition",
-    "text": "Research Recognition\n\n  2026Best Paper AwardINFORMS Technical Section on Telecommunications and Network Analytics\n  2025Best Paper AwardINFORMS Transportation Science and Logistics Society\n  2024Excellence Research Award in Applied MathematicsWashington Academy of Sciences\n  2022Best Paper AwardJournal of Global Optimization\n  2019Koopman AwardINFORMS Military and Security Applications Society\n\nExplore the complete publication record →    Funded Research – Grants →    All awards and honors →",
+    "text": "Research Recognition\n\n  2026Best Paper AwardINFORMS Technical Section on Telecommunications and Network Analytics\n  2025Best Paper AwardINFORMS Transportation Science and Logistics Society\n  2024Excellence Research Award in Applied MathematicsWashington Academy of Sciences\n  2022Best Paper AwardJournal of Global Optimization\n  2019Koopman AwardINFORMS Military and Security Applications Society\n\nFeatured publications →    All publications →    Funded Research – Grants →    All awards and honors →",
     "crumbs": [
       "Research Overview"
     ]

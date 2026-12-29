@@ -160,7 +160,7 @@ window.PUBLICATIONS = [
       "Military & Security Operations"
     ],
     "status": "published",
-    "selected": false,
+    "selected": true,
     "awards": [],
     "id": "lejeune-2026-stochastic-optimization-model-with-exogenous-and-decision-de",
     "authors": [
@@ -725,7 +725,7 @@ window.PUBLICATIONS = [
       "Supply Chain & Operations"
     ],
     "status": "published",
-    "selected": false,
+    "selected": true,
     "awards": [],
     "id": "lejeune-2022-distributionally-robust-optimization-under-decision-dependen",
     "authors": [
