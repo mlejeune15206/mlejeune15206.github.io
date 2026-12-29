@@ -1451,3 +1451,5 @@ h2[id], section[id]{ scroll-margin-top: 1.5rem; }
 .research-philosophy{ background: #17395e !important; border: 0 !important; border-radius: 10px; }
 .research-philosophy span{ color: #fff !important; }
 .research-philosophy b{ color: #a9cff0 !important; }
+/* Home: keep the hidden link icon from pushing the centered heading to the left */
+.vl-home-research-signature h2 .anchorjs-link{ position: absolute; }
