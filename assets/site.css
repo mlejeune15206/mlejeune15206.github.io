@@ -1470,3 +1470,5 @@ h2[id], section[id]{ scroll-margin-top: 1.5rem; }
 @media (min-width: 1300px) and (max-width: 1365px){ .ra-band li{ font-size: .86rem; } }
 /* Research figure: closing sentence in bold, not italic */
 .ra .ra-note{ font-style: normal; font-weight: 700; color: #fff; }
+/* Research boxes: same margin on the left and on the right */
+.research-card{ padding-left: 1.25rem; padding-right: 1.25rem; }
